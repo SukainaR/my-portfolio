@@ -1,0 +1,90 @@
+[
+  {
+    "id": "project-1",
+    "title": "E-Commerce Platform",
+    "description": "Full-stack e-commerce platform with payment integration, inventory management, and real-time notifications.",
+    "image": "/images/project1.jpg",
+    "tech": ["React", "Node.js", "MongoDB", "Stripe"],
+    "category": "fullstack",
+    "link": "https://github.com/yourname/ecommerce",
+    "liveDemo": "https://ecommerce-demo.com",
+    "year": 2024
+  },
+  {
+    "id": "project-2",
+    "title": "3D Portfolio Interactive",
+    "description": "Interactive portfolio website featuring Three.js 3D elements, Framer Motion animations, and particle effects.",
+    "image": "/images/project2.jpg",
+    "tech": ["React", "Three.js", "Framer Motion", "Tailwind"],
+    "category": "frontend",
+    "link": "https://github.com/yourname/portfolio",
+    "liveDemo": "https://portfolio.com",
+    "year": 2024
+  },
+  {
+    "id": "project-3",
+    "title": "Task Management App",
+    "description": "Collaborative task management application with real-time updates, drag-and-drop, and team features.",
+    "image": "/images/project3.jpg",
+    "tech": ["React", "Firebase", "Tailwind", "Redux"],
+    "category": "fullstack",
+    "link": "https://github.com/yourname/taskapp",
+    "liveDemo": "https://taskapp-demo.com",
+    "year": 2023
+  },
+  {
+    "id": "project-4",
+    "title": "Machine Learning Dashboard",
+    "description": "Data visualization dashboard for ML model monitoring with real-time metrics and predictive analytics.",
+    "image": "/images/project4.jpg",
+    "tech": ["React", "Python", "D3.js", "FastAPI"],
+    "category": "fullstack",
+    "link": "https://github.com/yourname/ml-dashboard",
+    "liveDemo": "https://ml-dashboard-demo.com",
+    "year": 2023
+  },
+  {
+    "id": "project-5",
+    "title": "Social Media Analytics",
+    "description": "Analytics tool for tracking social media performance across multiple platforms with AI-powered insights.",
+    "image": "/images/project5.jpg",
+    "tech": ["React", "Node.js", "PostgreSQL", "Chart.js"],
+    "category": "fullstack",
+    "link": "https://github.com/yourname/social-analytics",
+    "liveDemo": "https://social-analytics.com",
+    "year": 2023
+  },
+  {
+    "id": "project-6",
+    "title": "AI Chat Interface",
+    "description": "Beautiful chat interface powered by OpenAI API with conversation history and code syntax highlighting.",
+    "image": "/images/project6.jpg",
+    "tech": ["React", "OpenAI API", "Express", "Socket.io"],
+    "category": "frontend",
+    "link": "https://github.com/yourname/ai-chat",
+    "liveDemo": "https://ai-chat-demo.com",
+    "year": 2024
+  },
+  {
+    "id": "project-7",
+    "title": "Crypto Portfolio Tracker",
+    "description": "Real-time cryptocurrency portfolio tracker with price alerts, historical analysis, and portfolio optimization.",
+    "image": "/images/project7.jpg",
+    "tech": ["React", "CoinGecko API", "Chart.js", "Context API"],
+    "category": "frontend",
+    "link": "https://github.com/yourname/crypto-tracker",
+    "liveDemo": "https://crypto-tracker.com",
+    "year": 2023
+  },
+  {
+    "id": "project-8",
+    "title": "Design System Component Library",
+    "description": "Reusable component library with Storybook documentation, TypeScript support, and comprehensive test coverage.",
+    "image": "/images/project8.jpg",
+    "tech": ["React", "TypeScript", "Storybook", "Jest"],
+    "category": "frontend",
+    "link": "https://github.com/yourname/design-system",
+    "liveDemo": "https://design-system-docs.com",
+    "year": 2024
+  }
+]
