@@ -1,5 +1,4 @@
 import { Canvas, useFrame } from '@react-three/fiber';
-import { Mesh } from 'three';
 import { useRef } from 'react';
 
 function RotatingCube() {
