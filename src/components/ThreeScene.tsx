@@ -41,7 +41,7 @@ function PortfolioScene() {
 
   const coreSize = 16 * scale;
   const orbitBoxSize = 3.2 * scale;
-  const cameraZ = 22 * scale;
+  const cameraZ = 22; //* scale;
 
   return (
     <>

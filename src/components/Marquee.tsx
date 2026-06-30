@@ -1,10 +1,5 @@
 const items = [
-  'AR Development', 'VR Games', 'Projection Mapping', 'UX Design',
-  'Full Stack', '3D Modeling', 'Interactive Installation',
-  'React · Vue · Next.js', 'Unity · Blender', 'Figma',
-  'AR Development', 'VR Games', 'Projection Mapping', 'UX Design',
-  'Full Stack', '3D Modeling', 'Interactive Installation',
-  'React · Vue · Next.js', 'Unity · Blender', 'Figma',
+   'Design without code is a sketch', 'Code without design is a tool', 'I build the full experience', 'from the first pixel to....', 'the last interaction.'
 ]
 
 export default function Marquee() {
@@ -12,9 +7,9 @@ export default function Marquee() {
     <div className="marquee-wrap">
       <div className="marquee-inner">
         {items.concat(items).map((item, i) => (
-          <span key={`${item}-${i}`}>
-            {item}
-            <span className="dot"> ✦</span>
+          <span key={`${item}-${i}`} className="marquee-item">
+            <span className="marquee-text">{item}</span>
+            <span className="dot">✦</span>
           </span>
         ))}
       </div>

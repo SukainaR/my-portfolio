@@ -1,10 +1,8 @@
-import logo from '../assets/Sukaina_Rizwan_Logo.svg?url';
-
 export default function Nav() {
   return (
     <nav>
       <div className="nav-logo">
-        <img src={logo} alt="Sukaina Rizwan Logo" className="logo-img" />
+        <img src="/assets/Sukaina_Rizwan_Logo.svg" alt="Sukaina Rizwan Logo" className="logo-img" />
       </div>
 
       <ul className="nav-links">

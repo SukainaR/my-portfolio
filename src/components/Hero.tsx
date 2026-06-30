@@ -25,7 +25,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero-sub">
-            I'm <strong>Sukaina Rizwan</strong> — I build at the intersection of design and technology.
+            I'm <strong>Sukaina Rizwan</strong>, I build at the intersection of design and technology.
             AR experiences, VR games, political installations, enterprise UX,
             and full-stack applications. From concept to code.
           </p>
