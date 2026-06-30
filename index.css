@@ -38,7 +38,7 @@ nav {
   left: 0;
   right: 0;
   z-index: 100;
-  padding: 1.25rem 3rem;
+  padding: 1rem 1rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -87,6 +87,53 @@ nav {
 
 .nav-links a:hover {
   color: var(--accent);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  color: var(--text);
+}
+
+.nav-toggle span,
+.nav-toggle span::before,
+.nav-toggle span::after {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--text);
+  border-radius: 999px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-toggle span::before,
+.nav-toggle span::after {
+  position: relative;
+}
+
+.nav-toggle span::before {
+  top: -7px;
+}
+
+.nav-toggle span::after {
+  top: 5px;
+}
+
+.nav-links.open {
+  display: flex;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.contact-links {
+  padding-top: 0.5rem;
 }
 
 .hero {
@@ -701,10 +748,48 @@ footer {
 @media (max-width: 768px) {
   nav {
     padding: 1rem 1.5rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .nav-toggle {
+    display: block;
   }
 
   .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    background: rgba(10, 10, 10, 0.98);
+    border-top: 1px solid var(--border);
+    padding: 1rem 0;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .contact-links {
+    order: 2;
   }
 
   .hero {

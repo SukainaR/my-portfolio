@@ -9,8 +9,8 @@ type Status = 'idle' | 'sending' | 'success' | 'error'
 
 const links = [
   { label: 'Email', value: 'rizwansukaina@gmail.com', href: 'mailto:rizwansukaina@gmail.com' },
-  { label: 'LinkedIn', value: 'linkedin.com/in/sukaina-rizwan', href: 'https://linkedin.com/in/sukaina-rizwan' },
-  { label: 'GitHub', value: 'github.com/sukaina-rizwan', href: 'https://github.com/sukaina-rizwan' },
+  { label: 'LinkedIn', value: 'linkedin.com/in/sr', href: 'https://www.linkedin.com/in/sukaina11/' },
+  { label: 'GitHub', value: 'github.com/sr', href: 'https://github.com/SukainaR' },
 ]
 
 const inputStyle = {
@@ -51,9 +51,7 @@ export default function Contact() {
       <p className="section-label">Get in Touch</p>
       <h2 className="section-title">Let's work together</h2>
 
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: '1fr 1fr',
+      <div className="contact-grid" style={{
         gap: '5rem',
         marginTop: '3rem',
         alignItems: 'start',
@@ -235,7 +233,7 @@ export default function Contact() {
         </div>
 
         {/* RIGHT — Direct links */}
-        <div style={{ paddingTop: '0.5rem' }}>
+        <div className="contact-links" style={{ paddingTop: '0.5rem' }}>
           <p style={{
             fontFamily: 'var(--mono)',
             fontSize: '0.62rem',
