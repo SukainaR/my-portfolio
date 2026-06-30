@@ -11,6 +11,7 @@ export interface Project {
   type: string
   liveLink?: string
   figmaLink?: string
+  videoUrl?: string
   hasVideo: boolean
   imageCount: number
 }
@@ -57,6 +58,7 @@ export const projects: Project[] = [
     stack: ['Blender', 'After Effects', 'Python', 'Unity', 'Motion Sensor', 'Multi-Projector Array'],
     type: 'Installation · Art',
     hasVideo: true,
+    videoUrl: 'https://drive.google.com/file/d/1seo2uoY_6SQkT47zHNiAoc0RlvoESCCj/view?usp=drive_link',
     imageCount: 9,
   },
   {

@@ -73,7 +73,14 @@ export default function ProjectPage() {
   // Gallery = all images except hero (index 0)
   const galleryImages = images.slice(1)
 
-  const videoSrc = `${base}projects/${project.id}/video.mp4`
+  const getGoogleDrivePreviewUrl = (url: string) => {
+    const match = url.match(/\/d\/([^/]+)/)
+    return match ? `https://drive.google.com/file/d/${match[1]}/preview` : url
+  }
+
+  const videoSrc = project.videoUrl ?? `${base}projects/${project.id}/video.mp4`
+  const isDriveVideo = Boolean(project.videoUrl?.includes('drive.google.com'))
+  const drivePreviewUrl = isDriveVideo ? getGoogleDrivePreviewUrl(project.videoUrl!) : ''
 
   return (
     <div style={{ background: 'var(--bg)', minHeight: '100vh', color: 'var(--text)' }}>
@@ -431,15 +438,53 @@ export default function ProjectPage() {
               <span style={{ display: 'inline-block', width: '1.5rem', height: '1px', background: 'var(--accent)' }} />
               Video
             </p>
-            <video
-              controls
-              controlsList="nodownload"
-              disablePictureInPicture
-              onContextMenu={(e) => e.preventDefault()}
-              style={{ width: '100%', maxHeight: '540px', background: 'var(--surface)', display: 'block' }}
-            >
-              <source src={videoSrc} type="video/mp4" />
-            </video>
+            {isDriveVideo ? (
+              <>
+                <div style={{ position: 'relative', width: '100%', paddingTop: '56.25%' }}>
+                  <iframe
+                    src={drivePreviewUrl}
+                    title={`${project.title} video`}
+                    allow="autoplay; encrypted-media"
+                    allowFullScreen
+                    style={{
+                      position: 'absolute',
+                      top: 0,
+                      left: 0,
+                      width: '100%',
+                      height: '100%',
+                      border: 'none',
+                    }}
+                  />
+                </div>
+                <p style={{
+                  fontFamily: 'var(--mono)',
+                  fontSize: '0.82rem',
+                  color: 'var(--muted)',
+                  marginTop: '1rem',
+                  lineHeight: 1.6,
+                }}>
+                  If the embedded video does not appear, open it directly on Google Drive:
+                  <a
+                    href={project.videoUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    style={{ color: 'var(--accent)', marginLeft: '0.35rem', textDecoration: 'underline' }}
+                  >
+                    Watch on Google Drive
+                  </a>
+                </p>
+              </>
+            ) : (
+              <video
+                controls
+                controlsList="nodownload"
+                disablePictureInPicture
+                onContextMenu={(e) => e.preventDefault()}
+                style={{ width: '100%', maxHeight: '540px', background: 'var(--surface)', display: 'block' }}
+              >
+                <source src={videoSrc} type="video/mp4" />
+              </video>
+            )}
           </div>
         )}
 
